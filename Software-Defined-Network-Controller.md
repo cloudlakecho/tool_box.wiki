@@ -15,3 +15,77 @@
 ## 2. Software Defined Network
 [P4 Tutorial Welcome](https://lakis.web.elte.hu/prognets201920II/Labs/P4_tutorial.pdf) - visual explanation of control and data planes  
 [Term by Microsoft](https://learn.microsoft.com/en-us/archive/blogs/tip_of_the_day/tip-of-the-day-demystifying-software-defined-networking-terms-the-cloud-compass-sdn-data-flows) 
+
+
+
+Autoconf and Make
+https://www.edwardrosten.com/code/autoconf/old.html
+
+# Please, not forget "> configure"
+$ autoconf configure.ac > configure
+$ chmod +x configure
+$ ./configure 
+
+Client and Gateway Installation
+    https://github.com/WaverleyLabs/fwknop/blob/master/Waverley%20Labs%20OpenSDP%20Installation%20and%20Configuration.pdf
+    
+
+MySQL
+
+'Mysql' is the client program , while mysqld is the server instance--
+    the 'd' in mysqld stands for daemon. 
+
+Installation
+
+	MySQL (mysql)
+
+	(1) Download DEB [1]
+	(2) Install
+	(3) $ apt-get install update [2]
+	(4) $ apt-get install mysql-server
+	(5) $ apt-get install mysql-shell
+
+
+Import database to MySQL -- questionable
+	(1) Create a mysql User and Group
+	(2) Data Directory Initialization 
+
+MySQLD (mysqld)
+    Looks like installed by $ apt-get install mysql-server
+    You could check by $ systemctl status mysql
+       You should see "Process: 7815 ExecStart=/usr/sbin/mysqld" line
+
+Error
+   Acces denined [6]
+       You need to log into mysql and add new user with password
+       after this you need to log in with the user ID like
+       $ mysql -u <user ID>
+
+Import database
+    $ mysql -u <user ID>
+    mysql> SHOW DATABASES;
+        if your database not existed
+    mysql> CREATE DATABASE <database name>;
+    mysql> exit;
+    $ mysql -u <user ID> -p <database name> < <SQL file> [7]
+
+
+Software Defined Perimeter
+    (1) Client
+        Installation
+            Followed https://raw.githubusercontent.com/WaverleyLabs/fwknop/master/Waverley%20Labs%20OpenSDP%20Installation%20and%20Configuration.pdf
+            If error at the step 3, $ sudo apt --fix-broken install            
+                 
+
+[1]: https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/#apt-repo-setup
+[2]: https://dev.mysql.com/doc/mysql-shell/8.0/en/mysql-shell-install-linux-quick.html
+[3]: https://dev.mysql.com/doc/refman/8.0/en/binary-installation.html#binary-installation-createsysuser
+[4]: https://dev.mysql.com/doc/refman/8.0/en/data-directory-initialization.html
+[5]: https://phoenixnap.com/kb/how-to-reset-mysql-root-password-windows-linux
+[6]: https://stackoverflow.com/a/42742610/5595995
+[7]: https://stackoverflow.com/a/4546797/5595995
+
+
+
+
+
