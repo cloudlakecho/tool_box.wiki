@@ -1,8 +1,8 @@
-Knowledge at Intellisense
+Knowledge 
 					Written from January 15, 2019
 
 Summary
-Repeated tasks from work at Intellisense in Torrance, California
+Repeated tasks from work 
 
 
 
