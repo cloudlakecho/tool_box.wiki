@@ -325,13 +325,14 @@ Definition and Practice
   </ul>
 https://deepai.org/
 
-Collection
-https://huggingface.co/models 
-NLP (Natural Language Process)
-    https://github.com/huggingface/transformers
-    https://github.com/YoongiKim/transformers 
 
-Limitation
+Collection   
+https://huggingface.co/models   
+NLP (Natural Language Process)   
+  &emsp; https://github.com/huggingface/transformers  
+  &emsp; https://github.com/YoongiKim/transformers   
+
+Limitation   
 Weak for outlier, if the dataset isn’t normal distribution in feature vector space, it looks like poor in generalization    
 
 Trendy
