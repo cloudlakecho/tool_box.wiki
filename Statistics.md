@@ -318,6 +318,11 @@ tok2vec, tagger, parser, senter, attribute_ruler, lemmatizer, ner
 
 
 Definition and Practice
+  <ul>
+  Detection: ability to distinguish an object from the background <br>
+  Recognition: ability to classify the object class (animal, human, vehicle, boat …) <br>
+  Identification: ability to describe the object in details (a man with a hat, a deer, a Jeep …) <br> 
+  </ul>
 https://deepai.org/
 
 Collection
