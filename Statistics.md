@@ -3,11 +3,11 @@
 Since 2019
 
 Contents
-Data	1
-Regression	1
-Neural Network	2
-Data and Dataset	14
-How to Evaluate	14
+Data	1  
+Regression	1  
+Neural Network	2   
+Data and Dataset	14  
+How to Evaluate	14  
 
 
 ### 1. Data
@@ -59,6 +59,17 @@ The standard error for this estimate would be 13.44, so we can say with 95% conf
 
 #### 1-2. Support Vector Machine  
    [Support Vector Machine with Kernel Trick](https://towardsdatascience.com/the-kernel-trick-c98cdbcaeb3f)
+
+#### 1-3. Descriptive, Inferential 
+
+What’s the Difference Between Descriptive Statistics vs. Inferential Statistics?   
+  <ul>
+
+  The key difference between descriptive and inferential statistics is descriptive statistics aren’t used to make an inference about a broader population, whereas inferential statistics are used for this purpose. Rather than being used to report on the data set itself, inferential statistics are used to generate insights across vast data sets that would be difficult or impossible to analyze.   
+
+  Essentially, descriptive statistics state facts and proven outcomes from a population, whereas inferential statistics analyze <ins>samplings</ins> to make predictions about larger populations.
+
+  </ul> 
 
 ### 2. Expert Systems
 
