@@ -1194,11 +1194,11 @@ Error
 Import database       
     `$ mysql -u <user ID>`      
     ```
-    mysql> SHOW DATABASES;   
-        if your database not existed   
-    mysql> CREATE DATABASE <database name>;  
-    mysql> exit;   
-    $ mysql -u <user ID> -p <database name> < <SQL file> [7]   
+    mysql> SHOW DATABASES;      
+        if your database not existed      
+    mysql> CREATE DATABASE <database name>;     
+    mysql> exit;      
+    $ mysql -u <user ID> -p <database name> < <SQL file> [7]     
     ```
 
 Create table using Shell:   
