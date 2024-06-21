@@ -1204,18 +1204,18 @@ Import database
 Create table using Shell:   
     
   <ul> 
-  CREATE DATABASE movies;  
-  USE movies;  
-  CREATE TABLE movies(title VARCHAR(50) NOT NULL,genre VARCHAR(30) NOT NULL,director VARCHAR(60) NOT NULL,release_year INT NOT NULL,PRIMARY KEY(title));  
-  INSERT INTO movie (title, releae_year, genre, director) VALUES ('The Fisher King', '1991', 'drama', 'Terry Gilliam');  
-  SELECT * FROM movie;  
+  CREATE DATABASE movies;    
+  USE movies;    
+  CREATE TABLE movies(title VARCHAR(50) NOT NULL,genre VARCHAR(30) NOT NULL,director VARCHAR(60) NOT NULL,release_year INT NOT NULL,PRIMARY KEY(title));    
+  INSERT INTO movie (title, releae_year, genre, director) VALUES ('The Fisher King', '1991', 'drama', 'Terry Gilliam');    
+  SELECT * FROM movie;    
   </ul> 
 
 See column:  
    
   <ul>  
-  SELECT <database>;  
-  DESCRIBE <table name>;   
+  SELECT \<database>;  
+  DESCRIBE \<table name>;   
   </ul> 
 
 Conditional search  
