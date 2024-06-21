@@ -1191,25 +1191,25 @@ Error
        `$ sudo mysql -u root -p`  
 
 
-Import database     
-    `$ mysql -u <user ID>`     
+Import database       
+    `$ mysql -u <user ID>`      
     ```
-    mysql> SHOW DATABASES;
-        if your database not existed
-    mysql> CREATE DATABASE <database name>;
-    mysql> exit;
-    $ mysql -u <user ID> -p <database name> < <SQL file> [7]
+    mysql> SHOW DATABASES;   
+        if your database not existed   
+    mysql> CREATE DATABASE <database name>;  
+    mysql> exit;   
+    $ mysql -u <user ID> -p <database name> < <SQL file> [7]   
     ```
 
-    Create table using Shell:   
+Create table using Shell:   
     
-    <ul> 
-    CREATE DATABASE movies;  
-    USE movies;  
-    CREATE TABLE movies(title VARCHAR(50) NOT NULL,genre VARCHAR(30) NOT NULL,director VARCHAR(60) NOT NULL,release_year INT NOT NULL,PRIMARY KEY(title));  
-    INSERT INTO movie (title, releae_year, genre, director) VALUES ('The Fisher King', '1991', 'drama', 'Terry Gilliam');  
-    SELECT * FROM movie;  
-    </ul> 
+  <ul> 
+  CREATE DATABASE movies;  
+  USE movies;  
+  CREATE TABLE movies(title VARCHAR(50) NOT NULL,genre VARCHAR(30) NOT NULL,director VARCHAR(60) NOT NULL,release_year INT NOT NULL,PRIMARY KEY(title));  
+  INSERT INTO movie (title, releae_year, genre, director) VALUES ('The Fisher King', '1991', 'drama', 'Terry Gilliam');  
+  SELECT * FROM movie;  
+  </ul> 
 
 See column:  
    
@@ -1229,7 +1229,7 @@ Sort
       from Data Explorer in StackExchange   
   </ul>   
 
-Inside  
+Inside    
 Information is in mysql database, so don’t remove it
 
   <ul> 
