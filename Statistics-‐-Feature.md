@@ -3,8 +3,9 @@
 ## 2. Feature Selection 
 
 New York Life
+
   <ul>  
-  transformation  
-  binning   
-  high-level categorical reduction   
+  transformation     
+  binning     
+  high-level categorical reduction     
   </ul> 
