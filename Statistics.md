@@ -364,7 +364,8 @@ Unstructured data is data stored in its native format and not processed until it
 
 ETL    
   &emsp; Stream ► Postgre ► JSON ► S3 ► PySpark    
-  &emsp;&emsp; example: Combine two tables with different time format and show one customer transaction history  
+  &emsp;&emsp; example: Combine two tables with different time format and show one customer transaction history   
+  &emsp;&emsp; CSV using PySpark
 
 
 ### How to Evaluate  
