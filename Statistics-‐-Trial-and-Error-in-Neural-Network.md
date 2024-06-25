@@ -5,14 +5,18 @@ Neural network isn't predictable, so additional calculation for better generaliz
  
 New York Life  
   <ul>  
+
   grid search  
   Bayesian optimization  
+
   </ul>
 
 ## 2. model testing and validation 
 
 New York Life
   <ul> 
+
   cross validation  
   bootstrapping  
+
   </ul> 
