@@ -29,8 +29,8 @@ Web
 </ul>
 
 20% ~ 40% development time is for testing
-Unit  
-  &emsp; unit test for all function? It looks like manually, but there is (Coverage test)[https://stackoverflow.com/questions/19811702/how-to-check-that-all-functions-have-a-test-case]: (tool)[https://coverage.readthedocs.io/en/latest/]. This check what section of code isn't used during runtime.  
+Unit    
+  &emsp; unit test for all function? It looks like manually, but there is [Coverage test](https://stackoverflow.com/questions/19811702/how-to-check-that-all-functions-have-a-test-case): [tool](https://coverage.readthedocs.io/en/latest/). This check what section of code isn't used during runtime.    
 Integration  
 
 F-35 8,000,000 line of code ((ref)[https://www.reddit.com/r/programming/comments/7cosjr/the_f35_runs_on_8m_lines_of_code/])   
