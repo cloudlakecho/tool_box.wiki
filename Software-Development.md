@@ -9,11 +9,13 @@ Pilot & Deployement
 Other useful skill
 
   <ul>
-    According to Jason Guaci at [2023 Holiday Special at Programming ThroughDown](https://www.programmingthrowdown.com/episodes/170-2023-holiday-special-live/) <br>
-    String manipulation <br>
-    Debugging <br>
+  
+  According to Jason Guaci at [2023 Holiday Special at Programming ThroughDown](https://www.programmingthrowdown.com/episodes/170-2023-holiday-special-live/) <br>
+  String manipulation <br>
+  Debugging <br>
     
-    Patrix look for software tool before write software because tool or method makes efficient <br> 
+  Patrix look for software tool before write software because tool or method makes efficient <br> 
+  
   </ul>  
   
 ### Development
@@ -28,7 +30,7 @@ Web
   [Phantom Automated Solution](https://www.phantomtest.com/) <br> 
 </ul>
 
-20% ~ 40% development time is for testing
+20% ~ 40% development time is for testing   
 Unit    
   &emsp; unit test for all function? It looks like manually, but there is [Coverage test](https://stackoverflow.com/questions/19811702/how-to-check-that-all-functions-have-a-test-case): [tool](https://coverage.readthedocs.io/en/latest/). This check what section of code isn't used during runtime.    
 Integration  
