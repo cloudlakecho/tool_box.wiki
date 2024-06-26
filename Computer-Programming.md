@@ -326,6 +326,7 @@ Custom or user made static and shared library
     
     
 #### CMake  
+
 &emsp; CMake is a generator of buildsystems. It can produce Makefiles, it can produce [Ninja](https://ninja-build.org/) build files, it can produce KDEvelop or Xcode projects, it can produce Visual Studio solutions. From the same starting point, the same CMakeLists.txt file. So if you have a platform-independent project, CMake is a way to make it buildsystem-independent as well.
     
 [CMakeLists.txt](http://derekmolloy.ie/hello-world-introductions-to-cmake/) 
@@ -411,10 +412,14 @@ Please, try use lower case for your varible because upper case are built in vari
 
     > cmake -G “Visual Studio 16 2019” -T host=x64
 
+for large code base:
+  &emsp; consider using "include" and "src" folders with own "CMakeLists.txt" file and using "add_subdirctory" function ([ref](https://stackoverflow.com/a/47163326/5595995))
+
 Convert Makefile back to CMakeLists.txt  
   &emsp; It looks like no automatic method ([ref](https://stackoverflow.com/a/9988443/5595995))  
   &emsp; It is doable manually ([ref](https://stackoverflow.com/a/46646419/5595995))  
     
+
 [GNU Make](https://www.gnu.org/software/make/manual/make.html) 
     
 How to debug code  
