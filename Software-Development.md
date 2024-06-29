@@ -4,7 +4,8 @@ Design
 Development  
 Testing  
 Conformance  
-Pilot & Deployement  
+Pilot & Deployment  
+Compliance
 
 Other useful skill
 
@@ -43,9 +44,11 @@ Tesla Model S 30,000,000 ((ref)[https://www.quora.com/How-many-lines-of-code-are
 
 Putting software in a server, where user download the product.
 Tool
-<ul>
+  <ul>
+
   [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow)  
-</ul> 
+
+  </ul> 
 
 User feedback is the best for new feature. 
 
@@ -53,3 +56,9 @@ User feedback is the best for new feature.
 
 [DO-178C](https://www.rapitasystems.com/do178)  
 [Future Airborne Capability Environment](https://www.opengroup.org/face/conformance-publications-and-tools) 
+
+### Compliance   
+
+Security   
+  &emsp; [OpenText](www.opentext.com)   
+  &emsp; [National Security Agency Technical Cyber Treat Framework](https://media.defense.gov/2019/Jul/16/2002158108/-1/-1/0/CTR_NSA-CSS-TECHNICAL-CYBER-THREAT-FRAMEWORK_V2.PDF)    
