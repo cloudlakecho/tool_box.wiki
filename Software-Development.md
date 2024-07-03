@@ -27,8 +27,10 @@ Other useful skill
 
 Web
 <ul>
+
   [Selenium](https://www.selenium.dev/) <br>  
   [Phantom Automated Solution](https://www.phantomtest.com/) <br> 
+
 </ul>
 
 20% ~ 40% development time is for testing   
@@ -36,9 +38,9 @@ Unit
   &emsp; unit test for all function? It looks like manually, but there is [Coverage test](https://stackoverflow.com/questions/19811702/how-to-check-that-all-functions-have-a-test-case): [tool](https://coverage.readthedocs.io/en/latest/). This check what section of code isn't used during runtime.    
 Integration  
 
-F-35 8,000,000 line of code ((ref)[https://www.reddit.com/r/programming/comments/7cosjr/the_f35_runs_on_8m_lines_of_code/])   
-  &emsp; Mostly C++ ((ref)[https://www.reddit.com/r/programming/comments/7cosjr/comment/dprs94y/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button])   
-Tesla Model S 30,000,000 ((ref)[https://www.quora.com/How-many-lines-of-code-are-in-a-Tesla-Model-S])   
+F-35 8,000,000 line of code ([ref](https://www.reddit.com/r/programming/comments/7cosjr/the_f35_runs_on_8m_lines_of_code/))   
+  &emsp; Mostly C++ ([ref](https://www.reddit.com/r/programming/comments/7cosjr/comment/dprs94y/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button))   
+Tesla Model S 30,000,000 ([ref](https://www.quora.com/How-many-lines-of-code-are-in-a-Tesla-Model-S))   
   
 ### Release
 
