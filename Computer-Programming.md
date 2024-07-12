@@ -874,7 +874,23 @@ Threading
     
 #### Test Driven Development    
 &emsp; Unit Test  
-&emsp; unittest (built-in tool)  
+&emsp; unittest (built-in tool)     
+  ```
+  # in "basicTests.py" code
+  import unittest
+
+  # Basically use alot of "asswerEqual" function
+  self.assertEqual(self.container.delete(3), True)
+  self.assertRaises(Exception, self.container.get_median)
+
+  # in "container.py" code
+  class Container:
+      # Way to "raise" (a runtime exception)
+      def get_median(self) -> int:
+          if len(self.group) == 0:
+              raised = True
+              self.assertFalse(raised, 'Exception raised')
+  ```   
 &emsp; Pytest tool: session > package > module > class > function [ref](https://docs.pytest.org/en/latest/how-to/fixtures.html#scope-sharing-fixtures-across-classes-modules-packages-or-session)   
 Multiprocessing
 &emsp; https://stackoverflow.com/a/18865028/5595995  
@@ -885,6 +901,7 @@ Debugging
     (Pdb) pdb.set_trace = lambda: None  # This replaces the set_trace() function!
     (Pdb) continue
     # No more breaks!
+
 
 #### Decorator    
 
