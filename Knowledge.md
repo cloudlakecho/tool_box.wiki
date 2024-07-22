@@ -1290,19 +1290,19 @@ Steady state Kalman filter: covariance is constant
 ### 29. Networking  
     
 And when you point your browser to localhost:3000 (or alternatively http://127.0.0.1:3000/, where http://127.0.0.1 is your computer’s loopback address)
-Port No: 3000
-IP Address: 127.0.0.1
+  &emsp; Port No: 3000
+  &emsp; IP Address: 127.0.0.1
 
-ARINC 664 is from IPv4 packet
-        IPv4 Simulation (in C++): Libpcap , PacketDrill   
+ARINC 664 is from IPv4 packet   
+  &emsp; IPv4 Simulation (in C++): Libpcap, PacketDrill   
 Serial port (UART)     
 HDMI (frame buffer) 
 
 Interface name 
-    For main router
-    $ ip route list | grep default | awk '{print $5} '
-          All names
-          $ ls /sys/class/net
+  &emsp; For main router  
+  &emsp; `$ ip route list | grep default | awk '{print $5} '`
+  &emsp;&emsp; All names   
+  &emsp;&emsp; `$ ls /sys/class/net`
 
 The intensity of a sound in decibels is 10 log10 (S1/S2), where S1 and S2 are the intensity of the two sounds; i.e., doubling the intensity of a sound means an increase of a little more than 3 dB. In ordinary usage, specification of the intensity of a sound implies a comparison of the intensity of the sound with that of a sound just perceptible to the human ear. For example, a 60-dB, or 6-bel, sound, such as normal speech, is six powers of 10 (i.e., 106, or 1,000,000) times more intense than a barely detectable sound, such as a faint whisper, of 1 dB.
 
@@ -1386,10 +1386,13 @@ Agile Software Development
   &emsp; Scope, analysis/software requirement, design, development, testing, pilot & deployment
 
 Realtime Operating Systems (RTOS)  
+
   <ul> 
+ 
   Architecture: Event driven     
   Design: Hierarchy state machine     
   One message queue and each super loop put message in the queue and without waiting back to the loop   
   Resource sharing is highest possible level: minimize Mutex and Semaphore   
   &emsp; More Ragana than Spaghetti codes
+ 
   </ul>   
