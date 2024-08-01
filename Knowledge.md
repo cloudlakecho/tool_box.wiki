@@ -1018,7 +1018,13 @@ SageMaker for Neural network with S3 Bucket
   &emsp;&emsp; With Docker Container: https://stackoverflow.com/a/58346333/5595995     
 
   &emsp; Docker Container to SageMaker deployable: [aws/sagemaker-inference-toolkit: Serve machine learning models within a 🐳 Docker container using 🧠 Amazon SageMaker. (github.com)](https://github.com/aws/sagemaker-inference-toolkit)  
+  
+  <ul>
+  
+  Use [Jupyther Notebook](https://docs.aws.amazon.com/sagemaker/latest/dg/ex1-prepare.html)
+     AWS -> SageMaker -> Applications and IDEs -> Notebooks -> Create notebook instance
 
+  </ul>
 
 S3 Bucket
 S3 Bucket for Dataset with S3 Bucket
