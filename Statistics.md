@@ -293,47 +293,64 @@ GRU
 Attention Mechanism  
 [Bahdanau and Lou](https://blog.floydhub.com/attention-mechanism/#bahdanau-att)
 
-GPT  
+
+### 10. GPT  
+
 Generative Pre-Training  
 
-The GPT architecture implements a [deep neural network](https://en.wikipedia.org/wiki/Deep_neural_network), specifically a [transformer](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) model,[<sup>9</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-gpt1paper-9) which uses attention in place of previous recurrence- and convolution-based architectures.[<sup>10</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-attention-10)[<sup>11</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-attentionRNNs-11) Attention mechanisms allow the model to selectively focus on segments of input text it predicts to be the most relevant.[<sup>12</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-jointly-12)[<sup>13</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-effective-13) This model allows for greatly increased [parallelization](https://en.wikipedia.org/wiki/Parallel_computing), and outperforms previous benchmarks for RNN/CNN/LSTM-based models.[<sup>9</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-gpt1paper-9)  
+  &emsp; [mini GPT 3 code](ttps://github.com/keras-team/keras-io/blob/master/examples/generative/text_generation_with_miniature_gpt.py)
+
+  <ul>
+
+  The GPT architecture implements a [deep neural network](https://en.wikipedia.org/wiki/Deep_neural_network), specifically a [transformer](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) model,[<sup>9</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-gpt1paper-9) which uses attention in place of previous recurrence- and convolution-based architectures.[<sup>10</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-attention-10)[<sup>11</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-attentionRNNs-11) Attention mechanisms allow the model to selectively focus on segments of input text it predicts to be the most relevant.[<sup>12</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-jointly-12)[<sup>13</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-effective-13) This model allows for greatly increased [parallelization](https://en.wikipedia.org/wiki/Parallel_computing), and outperforms previous benchmarks for RNN/CNN/LSTM-based models.[<sup>9</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-gpt1paper-9)  
+
+  </ul>
 
 Only decoder? 
 
 Transformer Model
+  &emsp; [example code from mini GPT 3](https://github.com/keras-team/keras-io/blob/master/examples/generative/text_generation_with_miniature_gpt.py#L82)
   
 Encoder and decoder
 
-
 BERT
-Bidirectional Encoder Representations from Transformers
-RNN Encoder-Decoder
-Only encoder? 
-Based on Transformer
- 
-ChatGPT
-Using GPT-3, trained with cleaner dataset
+  <ul>   
+  Bidirectional Encoder Representations from Transformers  
+  RNN Encoder-Decoder  
+  Only encoder?   
+  Based on Transformer  
+  </ul>
+
+ChatGPT  
+  &emsp; Using GPT-3, trained with cleaner dataset and manual feedback, score adjusting
 
 Word2Vec (Word to Vector)
+Word2Query  
 
 Token to Vector and NER  
 [THiNC](https://thinc.ai/docs/api-model) (spaCy barebone) 
 spaCy English Web Text Small model  
- 
- 
-tok2vec, tagger, parser, senter, attribute_ruler, lemmatizer, ner  
-&emsp; tok2vec is from [Hash Embedded CNN](https://spacy.io/api/architectures#HashEmbedCNN) [ref](https://spacy.io/api/tok2vec#config)      
-&emsp; Ner (NER) is from [Entity Recognizer](https://spacy.io/api/entityrecognizer), which is [Transition Parser](https://spacy.io/api/architectures#TransitionBasedParser)  
 
+  <ul> 
+ 
+  tok2vec, tagger, parser, sentencizer(?), attribute_ruler, lemmatizer, ner  
+  &emsp; tok2vec is from [Hash Embedded CNN](https://spacy.io/api/architectures#HashEmbedCNN) [ref](https://spacy.io/api/tok2vec#config)
+  &emsp; [sentencizer](https://spacy.io/api/sentencizer)            
+  &emsp; Ner (NER) is from [Entity Recognizer](https://spacy.io/api/entityrecognizer), which is [Transition Parser](https://spacy.io/api/architectures#TransitionBasedParser)    
 
+  </ul> 
 
 
 Definition and Practice
+
   <ul>
-  Detection: ability to distinguish an object from the background <br>
-  Recognition: ability to classify the object class (animal, human, vehicle, boat …) <br>
-  Identification: ability to describe the object in details (a man with a hat, a deer, a Jeep …) <br> 
+
+  Detection: ability to distinguish an object from the background <br>  
+  Recognition: ability to classify the object class (animal, human, vehicle, boat …) <br>  
+  Identification: ability to describe the object in details (a man with a hat, a deer, a Jeep …) <br>   
+
   </ul>
+
 https://deepai.org/
 
 
