@@ -176,8 +176,8 @@ e-mail marketing case
 order like good ok bad – logistic regression  
 multi class – logistic regression  
     
-decision tree - robust on outlier, no scaling, overfit  
-random forest – robust on outlier, no scaling, overfit  
+decision tree - robust on outlier, no scaling, overfit    
+random forest – robust on outlier, no scaling, overfit    
 logistic regression? not working?   
   &emsp; → random forest? not working?  
   &emsp;&emsp; → gradient boosting  
@@ -298,11 +298,19 @@ Attention Mechanism
 
 Generative Pre-Training  
 
-  &emsp; [mini GPT 3 code](ttps://github.com/keras-team/keras-io/blob/master/examples/generative/text_generation_with_miniature_gpt.py)
+  &emsp; [mini GPT 3 code](https://github.com/keras-team/keras-io/blob/master/examples/generative/text_generation_with_miniature_gpt.py)  
 
   <ul>
 
   The GPT architecture implements a [deep neural network](https://en.wikipedia.org/wiki/Deep_neural_network), specifically a [transformer](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) model,[<sup>9</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-gpt1paper-9) which uses attention in place of previous recurrence- and convolution-based architectures.[<sup>10</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-attention-10)[<sup>11</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-attentionRNNs-11) Attention mechanisms allow the model to selectively focus on segments of input text it predicts to be the most relevant.[<sup>12</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-jointly-12)[<sup>13</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-effective-13) This model allows for greatly increased [parallelization](https://en.wikipedia.org/wiki/Parallel_computing), and outperforms previous benchmarks for RNN/CNN/LSTM-based models.[<sup>9</sup>](https://en.wikipedia.org/wiki/GPT-2#cite_note-gpt1paper-9)  
+  
+  loss function: Sparse Categorical Crossentropy     
+ 
+    ```
+    loss_fn = tf.keras.losses.SparseCategoricalCrossentropy(from_logits=True)
+    # No loss and optimization based on word embeddings from
+    #   transformer block
+    ```
 
   </ul>
 
@@ -316,7 +324,7 @@ Encoder and decoder
 BERT
   <ul>   
   Bidirectional Encoder Representations from Transformers  
-  RNN Encoder-Decoder  
+  RNN Encoder-Decoder    
   Only encoder?   
   Based on Transformer  
   </ul>
@@ -324,18 +332,18 @@ BERT
 ChatGPT  
   &emsp; Using GPT-3, trained with cleaner dataset and manual feedback, score adjusting
 
-Word2Vec (Word to Vector)
+Word2Vec (Word to Vector)   
 Word2Query  
 
 Token to Vector and NER  
-[THiNC](https://thinc.ai/docs/api-model) (spaCy barebone) 
-spaCy English Web Text Small model  
+[THiNC](https://thinc.ai/docs/api-model) (spaCy bare bone)    
+spaCy English Web Text Small model    
 
   <ul> 
  
   tok2vec, tagger, parser, sentencizer(?), attribute_ruler, lemmatizer, ner  
-  &emsp; tok2vec is from [Hash Embedded CNN](https://spacy.io/api/architectures#HashEmbedCNN) [ref](https://spacy.io/api/tok2vec#config)
-  &emsp; [sentencizer](https://spacy.io/api/sentencizer)            
+  &emsp; tok2vec is from [Hash Embedded CNN](https://spacy.io/api/architectures#HashEmbedCNN) [ref](https://spacy.io/api/tok2vec#config)   
+  &emsp; [sentencizer](https://spacy.io/api/sentencizer)                
   &emsp; Ner (NER) is from [Entity Recognizer](https://spacy.io/api/entityrecognizer), which is [Transition Parser](https://spacy.io/api/architectures#TransitionBasedParser)    
 
   </ul> 
@@ -367,7 +375,7 @@ Trendy
 Paper with Code: method with highest accuracy in numerous dataset 
 
 
-### 5. Data and Dataset
+### 20. Data and Dataset
 
 [Dataset collection](https://huggingface.co/datasets)   
 
