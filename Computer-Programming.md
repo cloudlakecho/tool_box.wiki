@@ -1155,18 +1155,22 @@ Import database
 Create table using Shell:   
     
   <ul> 
+
   CREATE DATABASE movies;    
   USE movies;    
   CREATE TABLE movies(title VARCHAR(50) NOT NULL,genre VARCHAR(30) NOT NULL,director VARCHAR(60) NOT NULL,release_year INT NOT NULL,PRIMARY KEY(title));    
   INSERT INTO movie (title, releae_year, genre, director) VALUES ('The Fisher King', '1991', 'drama', 'Terry Gilliam');    
   SELECT * FROM movie;    
+
   </ul> 
 
 See column:  
    
   <ul>  
+
   SELECT \<database>;  
   DESCRIBE \<table name>;   
+
   </ul> 
 
 Conditional search  
@@ -1175,9 +1179,11 @@ Conditional search
 Sort
 
   <ul> 
+
   SELECT statement... [WHERE condition | GROUP BY `field_name(s)` HAVING condition] ORDER BY `field_name(s)` [ASC | DESC]  
-  Ex) SELECT * From Users WHERE DisplayName = ‘Cloud’ OREDER BY Reputation DESC   
-      from Data Explorer in StackExchange   
+  Ex) SELECT * From Users WHERE DisplayName = ‘Cloud’ OREDER BY Reputation DESC    
+      from Data Explorer in StackExchange 
+ 
   </ul>   
 
 Inside    
@@ -1187,6 +1193,7 @@ Information is in mysql database, so don’t remove it
   SELECT User, Host, Password FROM mysql.user;
   </ul> 
        
+
 ### 17. PostgreSQL
        
 `sudo bash logged in root user`  
