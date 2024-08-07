@@ -1168,13 +1168,32 @@ See column:
    
   <ul>  
 
-  SELECT \<database>;  
-  DESCRIBE \<table name>;   
+  SELECT \<database>;    
+  DESCRIBE \<table name>;      
 
   </ul> 
 
 Conditional search  
-  &emsp; SELECT * FROM Posts WHERE AnswerCount >= 3 AND PostTypeId = 1
+  ```
+  SELECT * FROM Posts WHERE AnswerCount >= 3 AND PostTypeId = 1
+
+  Table: Products
+
++-------------+---------+
+| Column Name | Type    |
++-------------+---------+
+| product_id  | int     |
+| low_fats    | enum    |
+| recyclable  | enum    |
++-------------+---------+
+
+SELECT product_id
+  FROM Products
+    WHERE low_fats = 'Y' 
+    AND
+    recyclable = 'Y'
+
+```
 
 Sort
 
