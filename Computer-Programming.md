@@ -606,7 +606,7 @@ Output
 
 Data Structure
 
-  &emsp; Array
+  &emsp; Array (List in Python)
 
     xy = [[6.0, 0.5], [6.1, 1.0], [6.2, 1.5], [6.3, 2.0], [6.4, 2.5], [6.5, 3.0], [6.6, 3.5], [6.7, 4.0], [6.8, 4.5]]
     x,y = zip(*xy)
@@ -622,8 +622,14 @@ Data Structure
     a[::-1]
     '4321'
     
-    img = img[:, :, ::-1].transpose(2, 0, 1)  # BGR to RGB, to 3x416x416
+    img = img[:, :, ::-1].transpose(2, 0, 1)  # BGR to RGB, to 3x416x416  
 
+  <ul>
+
+  find index of element: `[1,2,3].index(2)` # => 1 `[1,2,3].index(4)` # => ValueError
+  remove element: `hislist = ["apple", "banana", "cherry"]` `thislist.remove("banana")`
+
+  </ul>
 
   &emsp; Dictionary
     
