@@ -293,6 +293,15 @@ GRU
 Attention Mechanism  
 [Bahdanau and Lou](https://blog.floydhub.com/attention-mechanism/#bahdanau-att)
 
+Transfer Learning and Fine Tuning
+
+<ul>
+
+[example code](https://www.tensorflow.org/tutorials/images/transfer_learning)   
+transfer: freeze entire feature extraction, train classification layer (dense along with bath norm for MobileNet)  
+fine tuning: freeze low feature extraction (simple and generic), train (specific feature) layers   
+
+</ul>
 
 ### 10. GPT  
 
