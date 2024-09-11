@@ -270,7 +270,14 @@ It is because backprop, as a method to train multi-layer nets and back propagati
 [Object Recognition with Gradient-Based Learning by Yann LeCun, Patrick Haffner, Leon Bottous, Yoshua Begio at AT&T Shannon Lab)](http://yann.lecun.com/exdb/publis/pdf/lecun-99.pdf)
  
 YOLO  
-[Implementation in one file](https://raw.githubusercontent.com/experiencor/keras-yolo3/master/yolo3_one_file_to_detect_them_all.py) from [how to perform object detection with YOLO3 in Keras](https://machinelearningmastery.com/how-to-perform-object-detection-with-yolov3-in-keras/)
+
+  <ul>
+
+  [Implementation in one file](https://raw.githubusercontent.com/experiencor/keras-yolo3/master/yolo3_one_file_to_detect_them_all.py) from [how to perform object detection with YOLO3 in Keras](https://machinelearningmastery.com/how-to-perform-object-detection-with-yolov3-in-keras/)
+  load pre trained weight -> train entire neural network with only new labels - this might require large dataset
+  load pre trained weight -> train entire neural network with added label group like new number top of existing - this worked with small dataset
+
+  </ul>
 
 ResNet  
 Residual Neural Network  
@@ -295,13 +302,13 @@ Attention Mechanism
 
 Transfer Learning and Fine Tuning
 
-<ul>
+  <ul>
 
-[example code](https://www.tensorflow.org/tutorials/images/transfer_learning)   
-transfer: freeze entire feature extraction, train classification layer (dense along with bath norm for MobileNet)  
-fine tuning: freeze low feature extraction (simple and generic), train (specific feature) layers   
+  [example code](https://www.tensorflow.org/tutorials/images/transfer_learning)   
+  transfer: freeze entire feature extraction, train classification layer (dense along with bath norm for MobileNet)  
+  fine tuning: freeze low feature extraction (simple and generic), train (specific feature) layers   
 
-</ul>
+  </ul>
 
 ### 10. GPT  
 
