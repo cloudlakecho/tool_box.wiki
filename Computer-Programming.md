@@ -1354,6 +1354,19 @@ Software integration
 Code Testing   
 Unit test: no dependency verified  
 Mock objects are useful when you want to test interactions between a class under test and a particular interface.  
+
+Design Principle  
+  <ul>
+
+  S : Single-responsibility Principle  | too many source code
+  O : Open-closed Principle            | stuck bad foundation, so new code? 
+  L : Liskov Substitution Principle    |
+     This necessitates that all subclasses behave similarly to the parent class.
+  I : Interface Segregation Principle  |
+  D : Dependency Inversion Principle   |
+  
+  </ul>
+
 Design Pattern   
  
 
@@ -1365,19 +1378,19 @@ Structural pattern
   &emsp; Decorator  
  
 Behavioral pattern
-     State
-     Template method
-    Interator
+     State   
+     Template method  
+    Interator   
 
-Coding language choice
+Coding language choice   
 C can be used directly in-system programming, it is best to choose a language with garbage collection. – Linus Torvalds
-Rust – 
-Support the object-oriented programming paradigm - Bjarne Stroustrup about C++
-Simula, which as the name implies is a language primarily designed for simulations
-JavaScript can be used to build anything from mobile apps, web applications to even desktop applications.
-Since Java was just too complicated and big for handling server-side tasks LiveScript was seen as a natural extension to Java for handling the client-side tasks. This was supposed to be a companion to Java which would take care of the heavy server-side tasks and LiveScript would make client-side validations easy. - Brendan Eich (then a developer at Netscape Navigator)
+Rust –    
+Support the object-oriented programming paradigm - Bjarne Stroustrup about C++   
+Simula, which as the name implies is a language primarily designed for simulations  
+JavaScript can be used to build anything from mobile apps, web applications to even desktop applications.  
+Since Java was just too complicated and big for handling server-side tasks LiveScript was seen as a natural extension to Java for handling the client-side tasks. This was supposed to be a companion to Java which would take care of the heavy server-side tasks and LiveScript would make client-side validations easy. - Brendan Eich (then a developer at Netscape Navigator)  
 
-Coding tendency from my observation
+Coding tendency from my observation  
 
 &emsp; John Chauvin: inline function  
 &emsp; Roman Sandler: own tool box  
@@ -1388,35 +1401,35 @@ Coding tendency from my observation
 &emsp; Trishana: flat code architecture  
 
 &emsp; Andrew I have been programming since the early 80's. I have forgot tons of languages. Author has 1.3K answers and 3.1M answer views [5y](https://www.quora.com/How-many-lines-of-code-do-software-engineers-write-per-day-How-many-lines-of-good-code-would-be-reasonable/answer/Andrew-11538)   
-&emsp;&emsp; He helps organizations update antiquated ETL patterns to more modern event-based data movement and enrichment patterns. (it looks like he is mentioning SQL script) 
-&emsp;&emsp; Originally Answered: How many lines of code do Software Engineers write per day?
-&emsp;&emsp; On a great day, I might write -15,000 lines. On an unusually terrible day, I might only write +1,500 lines.
-&emsp;&emsp; I love refactoring and deleting bad code. So very rewarding. Mean person
+&emsp;&emsp; He helps organizations update antiquated ETL patterns to more modern event-based data movement and enrichment patterns. (it looks like he is mentioning SQL script)   
+&emsp;&emsp; Originally Answered: How many lines of code do Software Engineers write per day?  
+&emsp;&emsp; On a great day, I might write -15,000 lines. On an unusually terrible day, I might only write +1,500 lines.  
+&emsp;&emsp; I love refactoring and deleting bad code. So very rewarding. Mean person  
 &emsp;&emsp; If I added an unusually large quantity of code, it's probably because I was writing something terrible or something very simple and boring.
-&emsp; I suspect on average I am somewhere between -15,000 and 1,500 lines of code.
+&emsp; I suspect on average I am somewhere between -15,000 and 1,500 lines of code.  
 
        
 ### Easy to read code
        
 Class naming: context + verb + how  
-Nested loop depth max should be one.
-&embp; Loop and conditional clause may fit on the screen
+Nested loop depth max should be one.  
+&embp; Loop and conditional clause may fit on the screen  
 Function should be less than 10 lines or fit on screen?   
 One function does one thing.   
-Code total line max is 600. JavaScript would be longer from Trishana  
+Code total line max is 600. JavaScript would be longer from Trishana    
 
 Spaghetti Code: How to Avoid It To avoid a tangle of inefficient spaghetti code, 
-&emsp; programmers must:   
-&emsp; Be diligent: First and foremost, diligence and attention to detail are key. A developer must be keenly focused on creating the best architecture for their project and must not rush the architecture. 
-&emsp; Unit test often: By performing regular unit tests, you can reduce the likelihood that spaghetti code will occur. 
+&emsp; programmers must:     
+&emsp; Be diligent: First and foremost, diligence and attention to detail are key. A developer must be keenly focused on creating the best architecture for their project and must not rush the architecture.   
+&emsp; Unit test often: By performing regular unit tests, you can reduce the likelihood that spaghetti code will occur.    
 Double-check your programmers: An extra set of eyes can help, if you come across spaghetti code, address it immediately and ask that it be changed.   
-&emsp; Use lightweight frameworks: In 2020, there are a number of lean, lightweight frameworks you can implement. By keeping the framework streamlined, you are setting yourself up for more simplified solutions. 
-&emsp; Implement layers: In practice, layers help you correct spaghetti code more easily by addressing a single layer instead of an entire program.   
+&emsp; Use lightweight frameworks: In 2020, there are a number of lean, lightweight frameworks you can implement. By keeping the framework streamlined, you are setting yourself up for more simplified solutions.    
+&emsp; Implement layers: In practice, layers help you correct spaghetti code more easily by addressing a single layer instead of an entire program.     
 
-&emsp; Related Code Types There are a few related types of code you can review for additional learning: 
-&emsp;&emsp; Ravioli code: This is the term for errors in object-oriented code that occur when code is easy to understand in a class but not in the context of the entire project. 
-&emsp;&emsp; Lasagna code: This is a problem that can occur when you use layers to avoid spaghetti code and the layers are so interdependent on one another that a single break in a layer affects the whole project. 
-&emsp;&emsp; Pizza code: If a code architecture is too flat, it’s called a pizza code
+&emsp; Related Code Types There are a few related types of code you can review for additional learning:   
+&emsp;&emsp; Ravioli code: This is the term for errors in object-oriented code that occur when code is easy to understand in a class but not in the context of the entire project.   
+&emsp;&emsp; Lasagna code: This is a problem that can occur when you use layers to avoid spaghetti code and the layers are so interdependent on one another that a single break in a layer affects the whole project.   
+&emsp;&emsp; Pizza code: If a code architecture is too flat, it’s called a pizza code  
 
        
 ### Hard to read code
