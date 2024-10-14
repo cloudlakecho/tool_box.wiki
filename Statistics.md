@@ -12,6 +12,9 @@ How to Evaluate	14
 
 ### 1. Data
 
+designing data models and data warehouses  
+  &emsp; data processing automation, data quality, data governance, business intelligence, and data privacy.
+
 Unbalanced  
 Chipping, down and up sampling ( [sklearn’s `resample`](https://scikit-learn.org/stable/modules/generated/sklearn.utils.resample.html) or [TensorFlow’s tf.data sampler](https://www.tensorflow.org/tutorials/structured_data/imbalanced_data#using_tfdata) or [PyTorch’s WeightedRandomSampler](https://pytorch.org/docs/stable/data.html#torch.utils.data.WeightedRandomSampler)), merging near identical classes, nstead of treating each mistake equally, treat mistakes on rare classes as more important than mistakes on common classes. In response, we implemented focal loss à la FAIR’s [Focal Loss for Dense Object Detection](https://arxiv.org/pdf/1708.02002.pdf) paper.
 
