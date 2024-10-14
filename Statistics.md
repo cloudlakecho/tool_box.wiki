@@ -92,6 +92,8 @@ P(H|E) = P(E|H) P(H) / P(E)
 
 ### 4. Neural Network
 
+Machine Learning infrastructure (e.g., model deployment, model evaluation, optimization, data processing, debugging)  
+
 Beyond Regression: New Tools for Prediction and Analysis in the Behavioral Science. Thesis (Ph. D.). Appl. Math. Harvard University in January 1974  
 Convolution from Kunihiko Fukushima in 1980  
 Backpropagation from Paul Werbos  in 1974  
