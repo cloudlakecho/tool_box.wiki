@@ -1356,6 +1356,7 @@ Unit test: no dependency verified
 Mock objects are useful when you want to test interactions between a class under test and a particular interface.  
 
 Design Principle  
+
   <ul>
        
   |                                      |                                                                                   |  
