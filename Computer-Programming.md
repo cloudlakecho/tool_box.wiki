@@ -1360,14 +1360,14 @@ Design Principle
   <ul> 
 
 |                                      |                                                                                   |  
-| -------------------------------------|-----------------------------------------------------------------------------------|     
+| -------------------------------------|-----------------------------------------------------------------------------------|        
 | S : Single-responsibility Principle  | too many source code                                                              |    
 | O : Open-closed Principle            | stuck bad foundation, so new code?                                                |    
 | L : Liskov Substitution Principle    |                                                                                   |     
 |    This necessitates that all subclasses behave similarly to the parent class.                                           |     
 | I : [Interface Segregation Principle](https://stackify.com/interface-segregation-principle/)  |                          |     
 | D : Dependency Inversion Principle   |                                                                                   |    
-----------------------------------------------------------------------------------------------------------------------------      
+|--------------------------------------|-----------------------------------------------------------------------------------|          
 |                                      |                                                                                   |   
 
   </ul>      
