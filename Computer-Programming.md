@@ -1357,8 +1357,10 @@ Mock objects are useful when you want to test interactions between a class under
 
 Design Principle  
      
+  <ul> 
+
 |                                      |                                                                                   |  
-----------------------------------------------------------------------------------------------------------------------------     
+| -------------------------------------|-----------------------------------------------------------------------------------|     
 | S : Single-responsibility Principle  | too many source code                                                              |    
 | O : Open-closed Principle            | stuck bad foundation, so new code?                                                |    
 | L : Liskov Substitution Principle    |                                                                                   |     
@@ -1367,7 +1369,8 @@ Design Principle
 | D : Dependency Inversion Principle   |                                                                                   |    
 ----------------------------------------------------------------------------------------------------------------------------      
 |                                      |                                                                                   |   
-      
+
+  </ul>      
   
 Design Pattern   
  
