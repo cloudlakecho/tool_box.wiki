@@ -843,6 +843,9 @@ Step
 (5) Play button and Save Captures
  
 ImageMagick
+
+<ul>
+
 C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_Magick++_.dll
 C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_jpeg-xl_.dll
 C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_webp_.dll
@@ -879,12 +882,14 @@ C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\vcruntime140_1.dll
 C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_jp2_.dll
 C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_png_.dll
 
+</ul>
+
 C++ API  
     
 ### 10. OpenCV  
     
-Installation of C++
-For Pypi `pip install opencv-python`
+Installation of C++   
+For Pypi `pip install opencv-python`  
 
 `> conda install opencv` from https://stackoverflow.com/a/27052223/5595995 
 
@@ -895,10 +900,11 @@ For Pypi `pip install opencv-python`
 
 ### 11. ROS  
     
-Sensor
-Convert sensor message to ROS topic 
+Sensor   
+Convert sensor message to ROS topic    
 
 How to read the BAG file
+
     (Pdb) import rosbag
     (Pdb) bag = rosbag.Bag(bagfile)
     (Pdb) print(bag)
@@ -917,9 +923,12 @@ How to read the BAG file
                  /imu0             14381 msgs @ 10.0 kHz : sensor_msgs/Imu
 
 Read information by bag.
+
+```
 For some in 
     bag.read_messages(topics=”/imu0”):
         Print (some)
+```
 
 ### 12. Database
 
@@ -1275,9 +1284,9 @@ RTSP
   &emsp; Sending computer ([AirSim](https://github.com/Microsoft/AirSim/issues/892))    
   &emsp; `gst-launch-1.0 -v multifilesrc location=./IMG_7995.JPG loop=true       ! jpegdec ! videoconvert ! videoscale ! videorate ! video/x-raw,framerate=30/1 ! avenc_h263 ! h263parse ! rtph263pay pt=96 ! udpsink host=192.168.3.30 port=6000` 192.168.3.30 is receiving computer IP address  
     
-  &emsp; Reciving computer  
-  &emsp; `gst-launch-1.0 -v udpsrc                      port=6000 ! application/x-rtp,encoding-name=H263 ! rtph263depay ! h263parse ! avdec_h263 ! queue ! xvimagesink`   
-  &emsp; `gst-launch-1.0 -v udpsrc address=192.168.3.36 port=6000 ! application/x-rtp,encoding-name=H263 ! rtph263depay ! avdec_h263 ! queue ! autovideosink` (IP address is optional) 
+  &emsp; Receiving computer    
+  &emsp; `gst-launch-1.0 -v udpsrc port=6000 ! application/x-rtp,encoding-name=H263 ! rtph263depay ! h263parse ! avdec_h263 ! queue ! xvimagesink`     
+  &emsp; `gst-launch-1.0 -v udpsrc address=192.168.3.36 port=6000 ! application/x-rtp,encoding-name=H263 ! rtph263depay ! avdec_h263 ! queue ! autovideosink` (IP address is optional)    
 
     
 ### 27. Mathematics
