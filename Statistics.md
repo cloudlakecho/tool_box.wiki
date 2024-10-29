@@ -320,8 +320,9 @@ Transfer Learning and Fine Tuning
   <ul>
   
   [CleverHans](https://github.com/cleverhans-lab/cleverhans/tree/master/cleverhans/tf2/attacks)     
-    Projected Gradient Descent attack  
-    [Unsupervised Adversarial Attack](https://arxiv.org/abs/1907.05793)
+    &emsp; Projected Gradient Descent attack  
+    &emsp; simultaneous perturbation stochastic approximation (SPSA)   
+    &emsp; [Unsupervised Adversarial Attack](https://arxiv.org/abs/1907.05793)
 
   </ul>
 
