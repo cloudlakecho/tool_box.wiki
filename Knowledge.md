@@ -1340,13 +1340,21 @@ OpenVSwitch
 ### Hardware
 
 Kernel  
-[/proc/cmdline → /boot](https://superuser.com/a/462738/902063) to see what software called during booting time    
+
+  <ul>
+
+  [/proc/cmdline → /boot](https://superuser.com/a/462738/902063) to see what software called during booting time    
 or `$ hostnamectl` or `$ uname -r` or `$ cat /proc/version`  
 
   &emsp; Open /etc/default/sysstat using your favorite file editor and change ENABLED="false" to ENABLED="true" 
   &emsp; More details about “sar” command: [Isuru Perera](https://medium.com/@chrishantha/linux-performance-observability-tools-19ae2328f87f) and [Report using SAR](https://www.linuxtechi.com/generate-cpu-memory-io-report-sar-command/)    
   &emsp; &emsp; [Monitoring System Activities (sar)](https://docs.oracle.com/cd/E19455-01/805-7229/6j6q8svhc/index.html)  
   &emsp; &emsp; CPU utilization: `sar -u`  
+
+  [Looking at the Linux kernel with "reverse maps"](https://www.jwhitham.org/2016/01/looking-at-linux-kernel-with-reverse.html)  
+  &emsp; [Linux kernel](https://www.kernel.org/)  
+  &emsp; [git repositories](https://git.kernel.org/)
+  </ul>
 
 Server and workstation  
 Function: Servers are software and hardware that store data, manage network resources, and fulfill client requests. Workstations are laptops and PCs that quickly perform complex, technical tasks such as digital content creation and detailed analysis. The parts in a server are built to handle concurrent tasks more smoothly versus performing singular tasks faster, and with more error correction.
