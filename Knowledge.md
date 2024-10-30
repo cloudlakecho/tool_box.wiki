@@ -1353,7 +1353,8 @@ or `$ hostnamectl` or `$ uname -r` or `$ cat /proc/version`
 
   [Looking at the Linux kernel with "reverse maps"](https://www.jwhitham.org/2016/01/looking-at-linux-kernel-with-reverse.html)  
   &emsp; [Linux kernel](https://www.kernel.org/)  
-  &emsp; [git repositories](https://git.kernel.org/)
+  &emsp; [git repositories](https://git.kernel.org/)  
+  &emsp; example of [PowerPC kernel](https://github.com/jwhitham/ppc_linux/blob/rvs_linux/arch/powerpc/kernel/head_fsl_booke.S)  
   </ul>
 
 Server and workstation  
