@@ -412,17 +412,20 @@ Please, try use lower case for your varible because upper case are built in vari
 
     > cmake -G “Visual Studio 16 2019” -T host=x64
 
-for large code base:
+for large code base:   
   &emsp; consider using "include" and "src" folders with own "CMakeLists.txt" file and using "add_subdirctory" function ([ref](https://stackoverflow.com/a/47163326/5595995))
 
-Convert Makefile back to CMakeLists.txt  
+Convert Makefile back to CMakeLists.txt    
   &emsp; It looks like no automatic method ([ref](https://stackoverflow.com/a/9988443/5595995))  
   &emsp; It is doable manually ([ref](https://stackoverflow.com/a/46646419/5595995))  
     
 
-[GNU Make](https://www.gnu.org/software/make/manual/make.html) 
+[GNU Make](https://www.gnu.org/software/make/manual/make.html)    
     
-How to debug code  
+How to debug code    
+
+  <ul>
+
 &emsp; In Linux `$ gdb a.out`   
 
 &emsp; First need to compile with debug option, for example adding these lines in "CMakeLists.txt"  
@@ -435,8 +438,9 @@ How to debug code
     set(CMAKE_CXX_FLAGS_DEBUG "-O0 -ggdb")
     set(CMAKE_CXX_FLAGS_RELEASE "-O0 -ggdb") 
     
-&emsp; Second run the output file with gdb like    
-&emsp; `gdb --args ./send_ARP_test lo 10.1.11.79`
+&emsp; Second run the output file with `gdb` like
+&emsp;&emsp; when there is input parameters:     
+&emsp; `gdb --args ./send_ARP_test lo 10.1.11.79` 
 
 &emsp; And then you could see the variable using   
 &emsp;&emsp; `print <variable name>` 
@@ -450,7 +454,8 @@ How to debug code
 &emsp;&emsp; `break <where>` like `break 10` 10 is code line  
 
 &emsp; Text User Interface: `tui enable` – this will show source code with highlight  
-     
+    
+  </ul> 
 
 ### 7. C++
 
