@@ -438,8 +438,8 @@ How to debug code
     set(CMAKE_CXX_FLAGS_DEBUG "-O0 -ggdb")
     set(CMAKE_CXX_FLAGS_RELEASE "-O0 -ggdb") 
     
-&emsp; Second run the output file with `gdb` like
-&emsp;&emsp; when there is input parameters:     
+&emsp; Second run the output file with `gdb` like   
+&emsp;&emsp; when there is input parameters:      
 &emsp; `gdb --args ./send_ARP_test lo 10.1.11.79` 
 
 &emsp; And then you could see the variable using   
@@ -451,9 +451,9 @@ How to debug code
 &emsp; In the beginning execute the program up to break point  
 &emsp;&emsp; `Run`  
 &emsp; Put a break in the code  
-&emsp;&emsp; `break <where>` like `break 10` 10 is code line  
+  &emsp;&emsp; `break <where>` like `break 10` 10 is code line  
 
-&emsp; Text User Interface: `tui enable` – this will show source code with highlight  
+  &emsp; Text User Interface: `tui enable` – this will show source code with highlight    
     
   </ul> 
 
