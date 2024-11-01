@@ -494,7 +494,7 @@ TensorRT
     
 Matrix dimension by size(<matrix>)   
 Going through matrix
-"""  
+```  
 [total_row, total_col] = size(Data_Time);    
 % Declare and define 2D matrix    
 filtered = zeros(total_row, total_col);      
@@ -503,7 +503,8 @@ for row = 1:total_row
     cur_filtered = bandpass(Data_Time(1, :), [low_cut_off high_cut_off], fs);  
     filtered(row, :) = cur_filtered;  % Replace row  
 end  
-"""
+```
+
 Indent possible for better readable and indent is three (not four nor two)  
 Semicolon prevent automatic printout in Terminal  
 Nested functions  
@@ -514,7 +515,7 @@ Function definition on bottom! All functions I couldn’t believe…
 Function in different file  
 n a separate file (ex, functionsContainer.m)    
 
-"""
+```
 classdef functionsContainer
    methods
       function res = func1(obj,a)
@@ -525,22 +526,22 @@ classdef functionsContainer
       end
    end
 end
-"""
+```
 
 Then, in your script create an object:
 
-myObj = functionsContainer;
+`myObj = functionsContainer;`
 
 Finally, call whatever function you like:
 
-"""
+```
 res1 = myObj.func1(a);
 res2 = myObj.func2(x);
-"""
+```
  
 Or 
 
-"""
+```
 function [fh1, fh2] = example328959
     fh1 = @func1;
     fh2 = @func2;
@@ -553,14 +554,14 @@ end
 function z = func2(b)
     z = b.^2;
 end
-"""
+```
 
 Use as:
 
-"""
+```
 [f1, f2] = example328959;
 f1(2) % also 10
-""" 
+```
 
 ### 11. Groovy
     
