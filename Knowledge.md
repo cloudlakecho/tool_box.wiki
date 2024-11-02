@@ -102,18 +102,19 @@ Duplicate
 Right click on the file and then Elevate!
 
     
-### 3. Windows (Time for Boeing? Oh, there is PowerShell like Linux.)
+### 3. Windows    
+(Time for Boeing? Oh, there is PowerShell like Linux.)   
 
-	Linux	Windows
-File system	EXT2, EXT3, EXT4, Reisers FS, XFS and JFS	FAT, FAT32, NTFS and ReFS
-Type of kernel used	Monolithic kernel
-	Microkernel
+|	              | Linux	                                  | Windows                       |           
+|---------------------|-------------------------------------------|-------------------------------|
+|File system	      | EXT2, EXT3, EXT4, Reisers FS, XFS and JFS |	FAT, FAT32, NTFS and ReFS |
+|Type of kernel used  | Monolithic kernel                         |	Microkernel               |
 
-Hardware specification cmd and then systeminfo
-Copy file
-> xcopy *.txt my_folder
-Move file or directory
-> move stats.doc, morestats.doc c:\statistics	
+Hardware specification `cmd` and then `systeminfo`  
+Copy file  
+`> xcopy *.txt my_folder`  
+Move file or directory   
+`> move stats.doc, morestats.doc c:\statistics`	
 The move command is moving the directory "example" in the current directory to another directory called "new" that is also in the current directory.
 > move example new
 
