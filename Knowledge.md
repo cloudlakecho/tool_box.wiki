@@ -825,64 +825,69 @@ std::cout << d.day() << " " << d.month() << " " << d.year();
     
 ### 9. Unity3D
 
-View change
-Work with computer code
-    (1) Import New Asset in Unity3D
-    (2) Attach to Unity in Visual Studio - this is basically compiling C# files in the Asset Folder
-Depth map
-Example
-Step 
-(1) add plane and object
-(2) selection “Main Camera”
-(3) add C# code and Shader using add Asset by right click button
-(3) connect C# code by using Add Component under Inspector
-     Like ImageSynthesis.cs
-(4) Add Two Shaders code in Shader Setup
-(5) Adjust Camera Clipping Planes
-(6) add C# code for Save Captures button like ImageSaver.cs
-(5) Play button and Save Captures
+  <ul> 
+
+View change   
+Work with computer code      
+&emsp;    (1) Import New Asset in Unity3D  
+&emsp;    (2) Attach to Unity in Visual Studio - this is basically compiling C# files in the Asset Folder   
+
+Depth map  
+Example  
+Step   
+(1) add plane and object  
+(2) selection “Main Camera”  
+(3) add C# code and Shader using add Asset by right click button   
+(3) connect C# code by using Add Component under Inspector  
+     Like "ImageSynthesis.cs"  
+(4) Add Two Shaders code in Shader Setup  
+(5) Adjust Camera Clipping Planes  
+(6) add C# code for Save Captures button like "ImageSaver.cs"  
+(5) Play button and Save Captures  
  
+  </ul>
+
 ImageMagick
 
-<ul>
+  <ul>
 
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_Magick++_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_jpeg-xl_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_webp_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_MagickCore_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_lcms_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_zlib_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_MagickWand_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_libheif_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\mfc140u.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_bzlib_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_liblzma_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\msvcp140.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_cairo_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_libraw_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\msvcp140_1.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_exr_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_librsvg_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\msvcp140_2.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_flif_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_libxml_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\msvcp140_atomic_wait.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_freetype_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_libzip_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\msvcp140_codecvt_ids.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_fribidi_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_lqr_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\vcomp140.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_glib_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_openjpeg_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\vcruntime140.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_harfbuzz_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_pango_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\vcruntime140_1.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_jp2_.dll
-C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_png_.dll
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_Magick++_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_jpeg-xl_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_webp_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_MagickCore_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_lcms_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_zlib_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_MagickWand_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_libheif_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\mfc140u.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_bzlib_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_liblzma_.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\msvcp140.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_cairo_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_libraw_.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\msvcp140_1.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_exr_.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_librsvg_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\msvcp140_2.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_flif_.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_libxml_.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\msvcp140_atomic_wait.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_freetype_.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_libzip_.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\msvcp140_codecvt_ids.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_fribidi_.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_lqr_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\vcomp140.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_glib_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_openjpeg_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\vcruntime140.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_harfbuzz_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_pango_.dll   
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\vcruntime140_1.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_jp2_.dll  
+C:\Program Files\ImageMagick-7.1.0-Q16-HDRI\CORE_RL_png_.dll  
 
-</ul>
+  </ul>
 
 C++ API  
     
