@@ -1154,16 +1154,20 @@ numtest> db.numtest.find({number: {$eq:10}})
 MySQL (mysql)  
 
 Error  
+
+  <ul> 
+
    Acces denined [6]   
        You need to log into mysql and add new user with password  
        after this you need to log in with the user ID like  
        `$ mysql -u <user ID>`  
        or  
        `$ sudo mysql -u root -p`  
+  
+  </ul> 
 
-
-Import database       
-    `$ mysql -u <user ID>`      
+Import database         
+    `$ mysql -u <user ID>`          
     ```
     mysql> SHOW DATABASES;      
         if your database not existed      
@@ -1194,6 +1198,7 @@ See column:
   </ul> 
 
 Conditional search  
+
   ```
   SELECT * FROM Posts WHERE AnswerCount >= 3 AND PostTypeId = 1
 
@@ -1213,13 +1218,13 @@ SELECT product_id
     AND
     recyclable = 'Y'
 
-```
+  ```
 
 Sort
 
   <ul> 
 
-  SELECT statement... [WHERE condition | GROUP BY `field_name(s)` HAVING condition] ORDER BY `field_name(s)` [ASC | DESC]  
+  SELECT statement... [WHERE condition | GROUP BY `field_name(s)` HAVING condition] ORDER BY `field_name(s)` [ASC | DESC]     
   Ex) SELECT * From Users WHERE DisplayName = ‘Cloud’ OREDER BY Reputation DESC    
       from Data Explorer in StackExchange 
  
