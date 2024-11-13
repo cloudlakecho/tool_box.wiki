@@ -14,11 +14,11 @@
 test.c
 
 #include<stdio.h>
+
 extern int var;
 extern int foo();
 
-void main()
-{
+void main() {
   printf("value of var from foo: %d\n", foo());
   printf("accessing var directly:%d\n ", var);
 }
@@ -28,8 +28,7 @@ test1.c
 
 int var; /*global to this file and can be extern-ed by another file*/
 
-int foo(void)
-{
+int foo(void) {
    return ++var; 
 }
 ```
