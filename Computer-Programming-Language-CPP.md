@@ -108,4 +108,12 @@ Tool
   &emsp; [JSON](https://github.com/nlohmann/json)  
 
 Profiling: `valgrind --tool=callgrind --dump-instr=yes -v --instr-atstart=no ./<binary> > tmp`
+
+# 11. Time Consuming Code Modification
+
+  <ul>
   
+  same file name under different folders   
+  `extern` with no "CMakeLists.txt"
+
+  </ul>
