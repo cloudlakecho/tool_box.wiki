@@ -92,7 +92,7 @@ Information is in mysql database, so don’t remove it
 
 #### 16.1. Function
   <ul>
-
+  Aggregate  
   COUNT
 
   </ul> 
@@ -100,14 +100,19 @@ Information is in mysql database, so don’t remove it
 #### 16.2. Operator
   <ul> 
   
-  The IS NULL Operator
-  The IS NULL operator is used to test for empty values (NULL values).
+  The IS NULL Operator   
+  The IS NULL operator is used to test for empty values (NULL values).   
 
-  The following SQL lists all customers with a NULL value in the "Address" field:
+  The following SQL lists all customers with a NULL value in the "Address" field:  
 
-  SELECT CustomerName, ContactName, Address
-    FROM Customers
-      WHERE Address IS NULL;
+  SELECT CustomerName, ContactName, Address   
+    FROM Customers   
+      WHERE Address IS NULL;  
+
+  HAVING   
+  HAVING operates on aggregates. Since COUNT is an aggregate function, you can't use it in a WHERE clause.
+
+  </ul>
 
 ### 17. PostgreSQL
        
