@@ -409,6 +409,29 @@ Trendy
 Paper with Code: method with highest accuracy in numerous dataset 
 
 
+### 11. Multi Modal
+ 
+  <ul>
+  
+  [Tabular, textual, imagery example:](https://medium.com/@dave.cote.msc/hybrid-multimodal-neural-network-architecture-combination-of-tabular-textual-and-image-inputs-7460a4f82a2e)
+
+   ```
+   x = keras.layers.concatenate([fine_tuned_inceptionv3_layer.output, 
+     fine_tuned_glove_bilstm_att_layer.output,
+     fine_tuned_structured_layer.output]
+   )
+   x = Dense(50, activation='relu', name='dense_hidden_final')(x)
+   last_layer = Dense(1, activation='linear')(x)
+   model = keras.Model(inputs=[fine_tuned_inceptionv3_layer.input, 
+     fine_tuned_glove_bilstm_att_layer.input,
+     fine_tuned_structured_layer.input
+     ], 
+     outputs=[last_layer]
+   )
+   ```
+
+  </ul>
+
 ### 20. Data and Dataset
 
 [Dataset collection](https://huggingface.co/datasets)   
