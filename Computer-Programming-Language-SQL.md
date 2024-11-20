@@ -89,7 +89,25 @@ Information is in mysql database, so don’t remove it
   <ul> 
   SELECT User, Host, Password FROM mysql.user;
   </ul> 
-       
+
+#### 16.1. Function
+  <ul>
+
+  COUNT
+
+  </ul> 
+
+#### 16.2. Operator
+  <ul> 
+  
+  The IS NULL Operator
+  The IS NULL operator is used to test for empty values (NULL values).
+
+  The following SQL lists all customers with a NULL value in the "Address" field:
+
+  SELECT CustomerName, ContactName, Address
+    FROM Customers
+      WHERE Address IS NULL;
 
 ### 17. PostgreSQL
        
