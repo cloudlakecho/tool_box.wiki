@@ -78,8 +78,13 @@ Sort
   <ul> 
 
   SELECT statement... [WHERE condition | GROUP BY `field_name(s)` HAVING condition] ORDER BY `field_name(s)` [ASC | DESC]     
-  Ex) SELECT * From Users WHERE DisplayName = ‘Cloud’ OREDER BY Reputation DESC    
-      from Data Explorer in StackExchange 
+  ```
+  SELECT * 
+    From Users 
+      WHERE DisplayName = ‘Cloud’ 
+      OREDER BY Reputation DESC    
+  ``` 
+  from Data Explorer in StackExchange 
  
   </ul>   
 
@@ -87,7 +92,12 @@ Inside
 Information is in mysql database, so don’t remove it
 
   <ul> 
-  SELECT User, Host, Password FROM mysql.user;
+  
+  ```
+  SELECT User, Host, Password 
+    FROM mysql.user;
+  ```
+  
   </ul> 
 
 #### 16.1. Function
@@ -104,12 +114,12 @@ Information is in mysql database, so don’t remove it
   The IS NULL operator is used to test for empty values (NULL values).   
 
   The following SQL lists all customers with a NULL value in the "Address" field:  
-
+  ```
   SELECT CustomerName, ContactName, Address   
     FROM Customers   
       WHERE Address IS NULL;  
-
-  HAVING   
+  ```
+  HAVING      
   HAVING operates on aggregates. Since COUNT is an aggregate function, you can't use it in a WHERE clause.
 
   </ul>
