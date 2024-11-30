@@ -1396,17 +1396,24 @@ Nvidia Control Panel -> Workstation -> View System Topology -> Driver version an
 
 Linux
     
-   $ lsmod | grep nvidia lsmod is LiSt kernel MODule
+   `$ lsmod | grep nvidia lsmod` is LiSt kernel MODule
 
-To see Nvidia GPU hardware spec like model   
-    
+  <ul>
+
+  [example of printer driver installation](https://developers.hp.com/hp-linux-imaging-and-printing/install/manual/distros/ubuntu)   
+
+  </ul>
+
+To see Nvidia GPU hardware spec like model
+   
+   ``` 
    $ lspci | grep VGA to find memory address
    $ lspci -v | grep -A7 VGA
    $ lspci -v | grep -A7 Audio
    $ lspci -v -s <memory address> like $ lspci -v -s 65:00.0
-
+   ```
     
-JetPack version   
+JetPack version      
   &emsp; at "/etc/apt/sources.list.d/nvidia-l4t-apt-source.list"  
   &emsp;&emsp; You will see like deb https://repo.download.nvidia.com/jetson/common r32.4 main  
   &emsp; `apt-cache show nvidia-jetpack`  
