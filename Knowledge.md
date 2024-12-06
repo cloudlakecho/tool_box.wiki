@@ -939,6 +939,14 @@ For some in
 ### 12. Database
 
 A system catalog is a group of tables and views that incorporate vital details regarding a database.
+  <ul>
+
+  fact tables hold the measurements, and dimension tables provide the descriptive attributes to understand those measurements.   
+  Star schema: This schema contains various dimension tables connected to a central fact table. It is simple and easy to understand, making it suitable for straightforward queries.  
+  Snowflake schema: An extension of the star schema, the snowflake schema consists of a fact table and multiple dimension tables with additional layers of normalization, forming a snowflake-like structure. It reduces redundancy and improves data integrity.   
+  Galaxy schema: Also known as a fact constellation schema, it contains two or more fact tables that share dimension tables. This schema is suitable for complex database systems that require multiple fact tables. [diagram](https://www.datacamp.com/blog/top-21-data-engineering-interview-questions-and-answers)  
+
+  </ul> 
 
 Data Lake
 Search
