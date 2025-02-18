@@ -189,6 +189,22 @@ logistic regression? not working?
   &emsp;&emsp; → gradient boosting  
 time series - [ARIMA by Bob Nau](https://people.duke.edu/~rnau/411arim3.htm) stands for combination of Autoregressive (AR) and Moving Average (MA) approaches within building a composite model of the time series, exponential smoothing, LSTM, RNN, GRU, attention mechanism, encoder decoder
 
+  <ul>
+
+  GAM: A generalized additive model is a type of generalized linear model that uses smooth functions to model the relationship between predictor variables and the response variable.   
+  GLM: A generalized linear model is a statistical model that describes the relationship between a response variable and explanatory variables. GLMs can handle different types of responses, including binary, count, and continuous data.    
+  AR: An autoregressive model uses a device's camera to track a user's movements and body shape, and then superimposes virtual objects on the user's image in real time.   
+
+  GAM and GLM steps   
+    Both GAMs and GLMs involve specifying the distribution of the response variable, the systematic component, and the link between the two.   
+
+  GAMs can be considered a general case of regression analysis, with GLMs being a special case.   
+
+  GAM and AR in practice   
+    GAMs can be used with autoregressive terms to model data. For example, GAMAR(3) can provide a better fit than GAM by using both ACF and PACF to estimate the model.   
+
+  </ul>
+
 encoder (auto encoder) with normal class only – anomaly (this is my own opinion from PatchCore and Fairness Aware Outlier Detection episode from Data Skeptic)  
 because encoder make an internal representation defined by the bottleneck layer
 
