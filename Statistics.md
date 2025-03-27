@@ -465,6 +465,11 @@ ETL
   &emsp;&emsp; example: Combine two tables with different time format and show one customer transaction history   
   &emsp;&emsp; CSV using PySpark
 
+Data Mining
+
+  <ul>
+  web scraping: BeautifulSoup, Selenium
+  </ul>
 
 ### How to Evaluate  
 
