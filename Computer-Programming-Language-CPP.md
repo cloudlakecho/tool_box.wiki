@@ -109,6 +109,32 @@ Tool
 
 Profiling: `valgrind --tool=callgrind --dump-instr=yes -v --instr-atstart=no ./<binary> > tmp`
 
+
+# 2. Priority Queue
+
+  <ul>
+
+  template <class T, class Container = vector<T>,  class Compare = less<typename Container::value_type> > class priority_queue;  
+  Priority queues are a type of container adaptors, specifically designed such that its first element is always the greatest of the elements it contains, according to some strict weak ordering criterion.  
+  [ref](https://cplusplus.com/reference/queue/priority_queue/#google_vignette)  
+
+  ```
+  struct compare_by_first {
+	//constexpr bool operator() (pair<int,int> const &a, pair<int,int> const &b) const noexcpt /* constexpr and noexcpt in C++ 11 */ {
+	//	return a.first < b.first;
+	//}
+
+	bool operator() (pair<int,int> const &a, pair<int,int> const &b) const {
+		return (a.first < b.first);
+	}
+  };
+  
+  priority_queue< pair<int,int>, vector<pair<int,int>>, compare_by_first > pq;
+  ```
+
+  </ul>
+
+
 # 11. Time Consuming Code Modification
 
   <ul>
