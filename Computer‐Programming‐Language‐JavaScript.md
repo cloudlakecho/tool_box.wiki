@@ -107,3 +107,15 @@ myCalculator(5, 5, myDisplayer);
 In the example above, myDisplayer is a called a callback function.  
 It is passed to myCalculator() as an argument.  
 
+# Acronym  
+Cumulative Layout Shift (CLS): Measures visual stability.  
+CSP: Contents Security Policy  
+DOM: Document Object Model   
+First Contentful Paint (FCP): Time until the first piece of content is rendered.  
+
+Largest Contentful Paint (LCP): Time until the largest content element is rendered.  
+SEO: Search Engine Optimization  
+SSR: Server Side Rendering  
+Total Blocking Time (TBT): Total time during which the main thread is blocked.  
+Time to Interactive (TTI): Time until the page is fully interactive.  
+XXS: Cross Site Scripting  
