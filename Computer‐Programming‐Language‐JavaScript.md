@@ -7,7 +7,7 @@ Designed by: Brendan Eich of Netscape initially; others have also contributed to
 # 2. Setting
 
 
-Best editor: Atom, NetBeans, NotePad++ and NotePad++ is my choice
+Best editor: Atom, NetBeans, NotePad++ and NotePad++ is my choice in Windows. Geany and Text Editor also do syntax highlight in Linux. 
 
 node.js npm, Node Package Management, is in there  
 starting with $ node  
