@@ -1,7 +1,11 @@
-# Javascript
+# 1. History
 
 December 4, 1995    
 Designed by: Brendan Eich of Netscape initially; others have also contributed to the ECMAScript standard ECMA: the European Computer Manufacturers Association   
+
+
+# 2. Setting
+
 
 Best editor: Atom, NetBeans, NotePad++ and NotePad++ is my choice
 
@@ -24,7 +28,10 @@ Installing a package globally allows you to use the code in the package as a set
 To download and install packages globally, on the command line, run the following command:   
 `npm install -g <package_name>`   
 
-Data Structure  
+
+# 3. Data Structure  
+
+  
 String   
 Number  
 Boolean (the values true and false)  
@@ -39,7 +46,41 @@ For JavaScript Object, in order to get keys, values, and entries we use Object.k
 •	Object.entries(obj) – returns an array of [key, value]   
 
 
-Debugging  
+    
+At the top level of programs and functions, let, unlike var, does not create a property on the global object. For example:  
+```
+var x = 'global';  
+let y = 'global';  
+console.log(this.x); // "global"  
+console.log(this.y); // undefined  
+```
+
+Variables declared by let have their scope in the block for which they are declared, as well as in any contained sub-blocks. In this way, let works very much like var. The main difference is that the scope of a var variable is the entire enclosing function.   
+A variable declaration without initialization (let x;) implicitly initializes the variable to undefined. 
+ 
+JavaScript Callbacks  
+A callback is a function passed as an argument to another function.   
+Using a callback, you could call the calculator function (myCalculator) with a callback (myCallback), and let the calculator function run the callback after the calculation is finished:   
+Example  
+```
+function myDisplayer(some) {
+  document.getElementById("demo").innerHTML = some;
+}
+
+function myCalculator(num1, num2, myCallback) {
+  let sum = num1 + num2;
+  myCallback(sum);
+}
+
+myCalculator(5, 5, myDisplayer);
+```
+
+In the example above, myDisplayer is a called a callback function.  
+It is passed to myCalculator() as an argument.  
+
+
+# 9. Debugging  
+
     
 ```
     console.log(<variable>) to print out in the source code
@@ -75,39 +116,11 @@ condition: Array(5) }
       Supports Digital Object Identifier (DOI)?: 'No' }              
 >                                                   
 ```
-    
-At the top level of programs and functions, let, unlike var, does not create a property on the global object. For example:  
-```
-var x = 'global';  
-let y = 'global';  
-console.log(this.x); // "global"  
-console.log(this.y); // undefined  
-```
 
-Variables declared by let have their scope in the block for which they are declared, as well as in any contained sub-blocks. In this way, let works very much like var. The main difference is that the scope of a var variable is the entire enclosing function.   
-A variable declaration without initialization (let x;) implicitly initializes the variable to undefined. 
- 
-JavaScript Callbacks  
-A callback is a function passed as an argument to another function.   
-Using a callback, you could call the calculator function (myCalculator) with a callback (myCallback), and let the calculator function run the callback after the calculation is finished:   
-Example  
-```
-function myDisplayer(some) {
-  document.getElementById("demo").innerHTML = some;
-}
 
-function myCalculator(num1, num2, myCallback) {
-  let sum = num1 + num2;
-  myCallback(sum);
-}
+# 10. Acronym
 
-myCalculator(5, 5, myDisplayer);
-```
-
-In the example above, myDisplayer is a called a callback function.  
-It is passed to myCalculator() as an argument.  
-
-# Acronym  
+  
 Cumulative Layout Shift (CLS): Measures visual stability.  
 CSP: Contents Security Policy  
 DOM: Document Object Model   
