@@ -142,6 +142,8 @@ Log information (like software run and power up):
 
 
 #### 3-1. PowerShell
+
+help command is `Get-Help Get-ChildItem`   
     
 Only show file name: `> Get-ChildItem 'yourPath' | select BaseName`  
   &emsp; `> Get-ChildItem 'yourPath' | select Name`  
