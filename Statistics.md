@@ -368,18 +368,26 @@ Only decoder?
 
 Transformer Model
   &emsp; [example code from mini GPT 3](https://github.com/keras-team/keras-io/blob/master/examples/generative/text_generation_with_miniature_gpt.py#L82)
-  
+  &emsp; feed forward, encoder and decoder   
+
 Encoder and decoder
+
+Later   
+  &emsp; only the Decoder block (or a stack of decoder-like layers) of the Transformer is the Generative Pre-trained Transformer (GPT) series.  
+  &emsp; [Improving Language Understanding by Generative Pre-training](https://cdn.openai.com/research-covers/language-  unsupervised/language_understanding_paper.pdf)
+
+
 
 BERT
   <ul>   
-  Bidirectional Encoder Representations from Transformers  
+  Bidirectional Encoder Representations from Transformers (Google, 2018)  
   RNN Encoder-Decoder    
-  Only encoder?   
+  Only encoder? using only the Encoder block for tasks like classification and question answering (where understanding context in both directions is crucial)  
   Based on Transformer  
   </ul>
 
 ChatGPT  
+  &emsp; only the Decoder block (or a stack of decoder-like layers) of the Transformer is the Generative Pre-trained Transformer (GPT) series.    
   &emsp; Using GPT-3, trained with cleaner dataset and manual feedback, score adjusting
 
 Word2Vec (Word to Vector)   
@@ -418,10 +426,20 @@ NLP (Natural Language Process)
   &emsp; https://github.com/huggingface/transformers  
   &emsp; https://github.com/YoongiKim/transformers   
 
-Limitation   
+Limitation     
 Weak for outlier, if the dataset isn’t normal distribution in feature vector space, it looks like poor in generalization    
+Hallucination
 
-Trendy
+  <ul>
+
+  "medical benefits of Swiss cheese" an LLM generating an answer that is grammatically correct and semantically plausible within the context of language patterns, but completely detached from factual reality. 
+  plausibility, lack of real world grounding, confabulation (invent specific but false, benefits, attribute generic benefits, sound authoritative) 
+  How be generated   
+    data scarcity for the specific query, pattern mathcing over fact checking, filling the blank
+
+  </ul>
+
+Trendy   
 Paper with Code: method with highest accuracy in numerous dataset 
 
 
