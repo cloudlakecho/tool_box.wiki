@@ -374,7 +374,7 @@ Encoder and decoder
 
 Later   
   &emsp; only the Decoder block (or a stack of decoder-like layers) of the Transformer is the Generative Pre-trained Transformer (GPT) series.  
-  &emsp; [Improving Language Understanding by Generative Pre-training](https://cdn.openai.com/research-covers/language-  unsupervised/language_understanding_paper.pdf) (OpenAI 2018) 
+  &emsp; [Improving Language Understanding by Generative Pre-training](https://cdn.openai.com/research-covers/language- unsupervised/language_understanding_paper.pdf) (OpenAI 2018, Iiya Stuskever: one of AlexNet authors, Jewish, University of Toronto) 
   &emsp;&emsp; unsupervised pre training, decoder only for generation, scaling up 
 
 BERT
