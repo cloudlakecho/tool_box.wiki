@@ -397,7 +397,7 @@ Different user could use different Tensorflow with CUDA by put these on the "~/.
 ```    
 export CUDA_HOME=/usr/local/cuda-old/cuda-9.0  
 export C_INCLUDE_PATH=${CUDA_HOME}/include:${C_INCLUDE_PATH}  
-export PATH=/usr/local/bin:${CUDA_HOME}/bin  
+export PATH=/usr/local/bin:${CUDA_HOME}/bin:${PATH}   
 export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:${CUDA_HOME}/lib64:${CUDA_HOME}/extras/CUPTI/lib64:${LD_LIBRARY_PATH}  
 export LIBRARY_PATH=${CUDA_HOME}/lib64:${LIBRARY_PATH}  
 ```    
