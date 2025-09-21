@@ -715,12 +715,12 @@ The keyboard shortcut is CTRL+SHIFT+M.
 Load pre trained weight
 Actual reading of pre trained weight is http://192.168.3.24:3000/ccho/ENNTRI_temp/src/branch/master/VideoSuperResolution/VSR/Backend/TF/Framework/Trainer.py#L155-L164    (Guide from Tensorflow: https://www.tensorflow.org/api_docs/python/tf/compat/v1/train/Saver)
 
-Install Keras in Anaconda: conda install -c anaconda keras-gpu 
-Install using pip pip install tensorflow-gpu==1.15 
-> tensorboard --logdir=C:\pre_trained_model\VORGNet\DO-ckpt_2019_01_17 --host localhost --port 6006
-This will show at http://localhost:6006/
-For multiple training records
-> tensorboard --logdir=Full_Random:R20_05-06_09-07,Partial_Random:R24_05-07_14-42
+Install Keras in Anaconda: `conda install -c anaconda keras-gpu`     
+Install using pip `pip install tensorflow-gpu==1.15`    
+> tensorboard --logdir=C:\pre_trained_model\VORGNet\DO-ckpt_2019_01_17 --host localhost --port 6006   
+This will show at http://localhost:6006/   
+For multiple training records   
+> tensorboard --logdir=Full_Random:R20_05-06_09-07,Partial_Random:R24_05-07_14-42    
 
 To see input and output tensors in PB file, Amazon SageMaker will recognize this as a loadable TensorFlow model. Your directory and file structure should look like this [1]:
 $ saved_model_cli show --all --dir <directory> 
