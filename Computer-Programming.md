@@ -381,8 +381,14 @@ Use camel casing ("camelCasing") when naming private or internal fields, and pre
     
 ### 9. CUDA
 
-To install specific version `sudo apt-get install cuda-tookit-<version>`     
-&emsp; Ex) `sudo apt-get install cuda-tookit-11-8`  
+There are two ways in installing Cuda toolkit.
+using a RUN file     
+using `apt-get install` command    
+To install specific version `sudo apt-get install cuda-tookit-<version>` people said "nvidia-cuda-toolkit" is written by 3rd party        
+&emsp; Ex) `sudo apt-get install cuda-tookit-11-8`    
+&emsp; for proper Cuda toolkit version   
+&emsp;&emsp; Compute Capability 6.x GPUs (Pascal architecture) are fully supported by the CUDA 11 toolkit, meaning they can be used for compiling and running applications with CUDA 11. [compute compability by the graphic card model](https://developer.nvidia.com/cuda-gpus)  
+
 [CUDA C/C++ Basic](https://www.nvidia.com/docs/io/116711/sc11-cuda-c-basics.pdf)  
 To compile `$ nvcc <code> -o <output>`     
 &emsp; `$ nvcc test.cu -o test`  
