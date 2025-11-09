@@ -383,6 +383,7 @@ Use camel casing ("camelCasing") when naming private or internal fields, and pre
 
 There are two ways in installing Cuda toolkit.
 using a RUN file     
+&emsp; you may disable Secure Boot in BIOS during installation in the dual boot computer   
 using `apt-get install` command    
 To install specific version `sudo apt-get install cuda-tookit-<version>` people said "nvidia-cuda-toolkit" is written by 3rd party        
 &emsp; Ex) `sudo apt-get install cuda-tookit-11-8`    
