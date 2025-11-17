@@ -1183,22 +1183,24 @@ Skin: Window, Preference, General, Appearance
     
 ### Jupyter Notebook  
 
-Close server: open new Terminal and jupyter notebook stop
-Jupyter to Python 
-    $ pip install jupyter
- $ pip install nbconvert
-  $ jupyter nbconvert testnotebook.ipynb --to python
+Close server: open new Terminal and jupyter notebook stop   
+Jupyter to Python
+```   
+  $ pip install jupyter  
+  $ pip install nbconvert  
+  $ jupyter nbconvert testnotebook.ipynb --to python  
+```
+`$ ipython <Python code>`   
+or   
+"get_ipython" is available only if the IPython module was imported that happens implicitly if you run ipython shell (or Jupyter notebook).   
+If not, the import will fail, but you can still import it explicitly with:  
+`from IPython import get_ipython`
 
-$ ipython <Python code>
-or
-get_ipython is available only if the IPython module was imported that happens implicitly if you run ipython shell (or Jupyter notebook).
-If not, the import will fail, but you can still import it explicitly with:
-from IPython import get_ipython
-
-Python code to Jupyter Notebook
-pip install p2j
-p2j <Python code>
-
+Python code to Jupyter Notebook  
+```
+pip install p2j  
+p2j <Python code>  
+```   
 &emsp; set up remote a Jupyter Lab instance on FENNTI (or any remote computer) 
     
     ```
