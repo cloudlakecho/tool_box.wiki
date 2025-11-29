@@ -235,8 +235,10 @@ Run a bash file `$ ./<file name>`
 See only folder: `$ ls –g –d -- */` or `$ ls -d */`  
 
 Only directory display `$ ls –g –d */`  
-`$ ls –g –d <sub directory>/*/`  
-`$ ls -IR <sub directory>/*`  
+  &emsp; `$ ls –g –d <sub directory>/*/`  
+  &emsp; `$ ls -IR <sub directory>/*`     
+  &emsp; all sub directories `ls -R | grep /`
+  
 See hidden file `$ ls –g –a` or `$ ls –g -al`  
 Display all files, directories and sub directories of the current directory `$ ls -lR`  
     
