@@ -503,13 +503,17 @@ The Root Mean Squared Log Error (RMSLE) can be defined using a slight modificati
 The formula for RMSLE is represented as follows:
 
 RMSLE =  √ 1/n ∑i=1~n (log(pi+1) − log(ai+1))2
- 
-Where:
-n  is the total number of observations in the (public/private) data set
-pi  is your prediction of target
-ai  is the actual target for  i
-log(x)  is the natural logarithm of  x, which is loge(x)
- 
+
+  <ul>   
+  Where:
+  n  is the total number of observations in the (public/private) data set
+  pi  is your prediction of target
+  ai  is the actual target for  i
+  log(x)  is the natural logarithm of  x, which is loge(x)
+  </ul>
+
+Augmented Retrieval Generative   
+  &emsp; relevant, accuracy, natural 
 
 
 ### Safety  
