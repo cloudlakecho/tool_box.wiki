@@ -1246,7 +1246,8 @@ Extract image
 &emsp; ex) `$ ffmpeg -i 250.avi -vf fps=30 250_%4d.jpg`  
 &emsp; `$ ffmpeg -i <input video> -r 30 image2 <output image>`  
 
-Screen cast:   
+Screen cast:      
+  &emsp; `ffmpeg -video_size 1920x1080 -framerate 30 -f x11grab -i :0.0 -c:v libx264 -preset ultrafast output.mp4`    
   &emsp; `> ffmpeg -f gdigrab -framerate 30 -i desktop output.mkv`  
   &emsp; `> ffmpeg -f gdigrab -framerate 30 -offset_x 10 -offset_y 20 -video_size 1920x1080 -show_region 1 -i desktop output.mkv`  
   &emsp; To grab the contents of the window named "Calculator":  
